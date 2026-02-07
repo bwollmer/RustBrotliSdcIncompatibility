@@ -1,0 +1,8 @@
+[package]
+name = "SdcCompressionWindowExample"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+brotli-decompressor="5.0.0"
+alloc-stdlib = "0.2.2"
